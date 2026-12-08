@@ -1,6 +1,10 @@
 <h1 align="center">Hi 👋, I'm Aarjav Jani</h1>
 <h3 align="center">Machine Learning Engineer · Computer Science and Engineering</h3>
 
+<p align="center">
+  <a href="https://github.com/AarjavJani/AarjavJani/blob/main/Aarjav_Jani_Resume.pdf"><img src="https://img.shields.io/badge/View_Resume-2EA44F?style=for-the-badge" alt="View my resume" /></a>
+</p>
+
 ---
 
 ## 🚀 About Me
@@ -61,28 +65,39 @@
 
 ## 🌟 Featured Projects
 
-### 🛰 [Dual-Image Super-Resolution for Optical Satellite Imagery](https://github.com/Arnavshah22/Dual-Image-Super-Resolution-for-optical-Satellite-Imagery)
-*With [Arnav Shah](https://github.com/Arnavshah22)*
-- Dual-stream EDSR-based architecture that processes two complementary satellite images before fusion
-- Feature fusion with channel-wise attention and concatenation for spectral and structural consistency
-- Full PyTorch pipeline: residual blocks, pixel-shuffle 4x upsampling, PROBA-V data loaders, augmentations, metrics
-- **22.7 dB PSNR**, ahead of classical and single-image SR baselines
+### 🛰 Dual-Image Super Resolution for Optical Satellite Imagery
+🔗 https://github.com/Arnavshah22/Dual-Image-Super-Resolution-for-optical-Satellite-Imagery
 
-### 🌈 [SAR → Optical Translation](https://github.com/Arnavshah22/SARs-Image-Colorization-using-Deep-Learning-)
-*With [Arnav Shah](https://github.com/Arnavshah22) · 🥇 1st position, Tech Xhibit 2025*
-- Noise-aware, disentangled two-stage pipeline that separates SAR speckle noise from content structure
-- Content–Semantic Colorization Network trained with perceptual, reconstruction, adversarial and cycle-consistency losses
-- Better PSNR, SSIM and visual coherence than Pix2Pix and vanilla GAN baselines
-- Full SAR preprocessing: normalization, speckle modeling, alignment
+- Developed a **dual-stream EDSR-based architecture** processing two complementary satellite images independently before fusion.
+- Implemented feature fusion using **channel-wise attention + concatenation**, improving spectral & structural consistency.
+- Built complete PyTorch ecosystem: residual blocks, pixel-shuffle upsampling, dataset loaders, augmentations, evaluation metrics.
+- Achieved **22.7 dB PSNR**, outperforming classical and single-image SR baselines.
+- Visualized results with bicubic → baseline → dual-SR comparisons for research interpretability.
+- Engineered extensible fusion mechanisms enabling future researchers to plug-and-play new feature strategies.
 
-### 🎉 [Ananta '25: GSFC University Fest Platform](https://ananta-2025.vercel.app/)
-*With [Arnav Shah](https://github.com/Arnavshah22) · 5,000+ users*
-- Modular system: event engine, QR passes, sponsor panel, admin console, digital vault
-- Real-time dashboards for volunteers, coordinators and admins
+---
 
-### 🛡 MayaBhedi Cyber Suite
-- Collaborative academic project: modular GUI suite for network scanning and malware analysis
-- Built with Python and YOLOv8
+### 🌈 SAR → Optical Translation (Noise-Aware Disentangled Two-Stage Pipeline)
+*(Based on your research paper)*
+
+- Designed a **two-stage disentangled learning framework** separating SAR noise from content structure.
+- Stage 1 learns **noise-aware latent encoding**, removing speckle influence from semantic representations.
+- Stage 2 produces high-fidelity optical images using a **Content–Semantic Colorization Network** trained with perceptual & reconstruction losses.
+- Utilized hybrid losses: **cycle-consistency, perceptual, adversarial realism**, improving color stability across terrains.
+- Achieved superior **PSNR, SSIM & visual coherence** compared to Pix2Pix/vanilla GAN baselines.
+- Built full SAR preprocessing pipeline (normalization, speckle modeling, alignment).
+
+---
+
+### 🎉 Ananta’25 – GSFC University Fest Platform (5,000+ Users)
+🔗 Website- https://www.anantagsfcu.in/
+
+- Led development of the **official fest platform**, used by 5,000+ students & faculty.
+- Built modular system: **Event Engine, QR Pass System, Sponsor Panel, Admin Console, Digital Vault**.
+- Backend using **Node + Express + SQL**, deployed on Vercel + Cloudflare achieving **99.9% uptime**.
+- Designed dynamic dashboards for volunteers, coordinators & admins with real-time data sync.
+- Collaborated across Media, Sponsorship, Events & Logistics teams ensuring smooth integration.
+- Managed deployment pipeline, version control, UI/UX, testing, and content workflows.
 
 ---
 
