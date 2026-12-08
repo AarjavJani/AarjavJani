@@ -187,7 +187,7 @@
 <summary><h2>🏅 GitHub Achievements</h2></summary>
 
 <p align="center">
-  <a href="https://github.com/AarjavJani?tab=achievements"><img src="Logos/yolo-achievement.png" width="110" alt="GitHub YOLO achievement badge" /></a>
+  <a href="https://github.com/AarjavJani?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="110" alt="GitHub YOLO achievement badge" /></a>
   <br />
   <b>YOLO</b>
 </p>
