@@ -1,24 +1,41 @@
-### Hi there 👋
-Hi my name is Aarjav. I'm a Senior at GSFC University.
-I'm currently pursuing my Undergaduate degree in Computer Science and Engineering.
+<h1 align="center">Hi 👋, I'm Aarjav Jani</h1>
+<h3 align="center">Computer Science and Engineering · GSFC University</h3>
+
+---
+
+## 🚀 About Me
+
+- 🎓 Senior at GSFC University, pursuing an undergraduate degree in Computer Science and Engineering
 - 📫 Reach me at **janiaarjav@gmail.com**
-<br>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/janiaarjav/" target="blank" alt="Link to my Linkedin profile."><img align="center" src="Logos/linked-in-alt.svg" alt="Linkedin logo" height="35" width="45" /></a>
-<a href="https://www.kaggle.com/janiaarjav" target="blank" alt="Link to my Kaggle profile."><img align="center" src="Logos/kaggle.svg" alt="Kaggle Logo" height="35" width="45" /></a>
+
+---
+
+## 🛠 Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
-<!--
-**AarjavJani/AarjavJani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AarjavJani&theme=github_dark" alt="GitHub profile summary" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AarjavJani&theme=github_dark" alt="Repositories per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AarjavJani&theme=github_dark" alt="GitHub statistics" />
+</p>
+
+---
+
+## 🔗 Connect With Me
+
+<p>
+  <a href="https://www.linkedin.com/in/janiaarjav/"><img src="https://img.shields.io/badge/LinkedIn-Aarjav%20Jani-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/janiaarjav"><img src="https://img.shields.io/badge/Kaggle-janiaarjav-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="mailto:janiaarjav@gmail.com"><img src="https://img.shields.io/badge/Email-janiaarjav-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
