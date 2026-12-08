@@ -78,7 +78,7 @@
 ---
 
 ### 🌈 SAR → Optical Translation (Noise-Aware Disentangled Two-Stage Pipeline)
-*(Based on your research paper)*
+🔗 https://github.com/Arnavshah22/SARs-Image-Colorization-using-Deep-Learning-
 
 - Designed a **two-stage disentangled learning framework** separating SAR noise from content structure.
 - Stage 1 learns **noise-aware latent encoding**, removing speckle influence from semantic representations.
@@ -90,7 +90,7 @@
 ---
 
 ### 🎉 Ananta’25 – GSFC University Fest Platform (5,000+ Users)
-🔗 Website- https://www.anantagsfcu.in/
+🔗 Website- https://ananta-2025.vercel.app/
 
 - Led development of the **official fest platform**, used by 5,000+ students & faculty.
 - Built modular system: **Event Engine, QR Pass System, Sponsor Panel, Admin Console, Digital Vault**.
@@ -98,6 +98,16 @@
 - Designed dynamic dashboards for volunteers, coordinators & admins with real-time data sync.
 - Collaborated across Media, Sponsorship, Events & Logistics teams ensuring smooth integration.
 - Managed deployment pipeline, version control, UI/UX, testing, and content workflows.
+
+---
+
+### 🛡 MayaBhedi Cyber Suite (Feb 2026 – Jul 2026)
+*Collaborative academic project*
+
+- A modular, GUI-based cybersecurity suite combining object detection, network scanning, malware analysis and more tools in one application.
+- Designed a **modular architecture** using clean code principles, so internal modules are easy to scale and customize.
+- Managed data flows and backend logic to integrate the different system components.
+- Used **YOLOv8** for detection and built the interface with Python GUI frameworks.
 
 ---
 
@@ -110,6 +120,16 @@
 **Co. Web Head, Ananta University Fest '25** (Dec 2024 – Nov 2025)
 - Led backend development of event dashboards in PHP and MySQL
 - Integrated a Google Dialogflow chatbot and managed deployment
+
+**Game Developer Intern, Twin Reality Technologies** (Jun 2025 – Aug 2025)
+- Developed a 2D physics-based "Burger Stacker" game from scratch in Unity, with randomized ingredient logic, score tracking and Figma-designed UI
+- Engineered a 3x3 "Pipeline Puzzle" game with puzzle-alignment tracking, randomized level generation and time-pressure mechanics
+- Managed the full lifecycle from logic architecture to hosting on Unity Hub, with consistent cross-device performance
+
+**Junior Web Developer, [Ananta University Fest '23](https://ananta.onrender.com/)** (Nov 2022 – Mar 2023)
+- Engineered dashboards for multiple teams using Bootstrap, PHP and MySQL
+- Built UI components such as forms and navigation menus, and optimized pages across screen sizes
+- Reduced AJAX request loading time by 20% by streamlining the code pipeline and optimizing images
 
 ---
 
