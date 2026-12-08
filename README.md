@@ -187,7 +187,9 @@
 <summary><h2>🏅 GitHub Achievements</h2></summary>
 
 <p align="center">
-  <img src="https://github-profile-trophy-orcin-eta.vercel.app/?username=AarjavJani&theme=algolia&no-frame=true&margin-w=15&column=4" alt="GitHub trophies" />
+  <a href="https://github.com/AarjavJani?tab=achievements"><img src="Logos/yolo-achievement.png" width="110" alt="GitHub YOLO achievement badge" /></a>
+  <br />
+  <b>YOLO</b>
 </p>
 
 <p align="center">
