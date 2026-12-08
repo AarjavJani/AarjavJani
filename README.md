@@ -7,8 +7,7 @@
 
 ---
 
-<details open>
-<summary><h2>🚀 About Me</h2></summary>
+## 🚀 About Me
 
 - 🎓 BTech in Computer Science and Engineering, GSFC University, Vadodara (2022–2026)
 - 🧪 Deep learning for satellite imagery: SAR → optical, GANs and super-resolution
@@ -18,12 +17,9 @@
 - 🤝 Open to collaborations on AI/ML, web apps and research engineering
 - 📫 Reach me at **janiaarjav@gmail.com**
 
-</details>
-
 ---
 
-<details open>
-<summary><h2>🛠 Tech Stack</h2></summary>
+## 🛠 Tech Stack
 
 **Languages**
 <p>
@@ -65,12 +61,9 @@
   <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
 </p>
 
-</details>
-
 ---
 
-<details open>
-<summary><h2>🌟 Featured Projects</h2></summary>
+## 🌟 Featured Projects
 
 ### 🛰 Dual-Image Super Resolution for Optical Satellite Imagery
 🔗 https://github.com/Arnavshah22/Dual-Image-Super-Resolution-for-optical-Satellite-Imagery
@@ -116,12 +109,9 @@
 - Managed data flows and backend logic to integrate the different system components.
 - Used **YOLOv8** for detection and built the interface with Python GUI frameworks.
 
-</details>
-
 ---
 
-<details open>
-<summary><h2>💼 Experience</h2></summary>
+## 💼 Experience
 
 **Software Developer Intern, Payguru Technosoft Pvt. Ltd.** (Dec 2025 – Jan 2026)
 - Built a multi-threaded email verification engine with DNS fallback and caching
@@ -141,12 +131,9 @@
 - Built UI components such as forms and navigation menus, and optimized pages across screen sizes
 - Reduced AJAX request loading time by 20% by streamlining the code pipeline and optimizing images
 
-</details>
-
 ---
 
-<details open>
-<summary><h2>🏆 Achievements and Certifications</h2></summary>
+## 🏆 Achievements and Certifications
 
 - 🥇 1st position, Tech Xhibit 2025
 - 🥉 3rd rank, New India Vibrant Hackathon 2023 (crop protection system)
@@ -154,12 +141,9 @@
 - 📜 Web Development, IIT Bhubaneswar
 - 📜 Computer Graphics, IIT Guwahati (SWAYAM NPTEL)
 
-</details>
-
 ---
 
-<details open>
-<summary><h2>📊 GitHub Stats and Summary</h2></summary>
+## 📊 GitHub Stats and Summary
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AarjavJani&theme=github_dark" alt="GitHub profile summary" />
@@ -179,12 +163,9 @@
   <img src="https://streak-stats.demolab.com/?user=AarjavJani&theme=github-dark-blue" alt="GitHub contribution streak" />
 </p>
 
-</details>
-
 ---
 
-<details open>
-<summary><h2>🏅 GitHub Achievements</h2></summary>
+## 🏅 GitHub Achievements
 
 <p align="center">
   <a href="https://github.com/AarjavJani?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="110" alt="GitHub YOLO achievement badge" /></a>
@@ -196,12 +177,9 @@
   <a href="https://github.com/AarjavJani?tab=achievements">View all my GitHub achievements</a>
 </p>
 
-</details>
-
 ---
 
-<details open>
-<summary><h2>🔗 Connect With Me</h2></summary>
+## 🔗 Connect With Me
 
 <p>
   <a href="https://www.linkedin.com/in/janiaarjav/"><img src="https://img.shields.io/badge/LinkedIn-Aarjav%20Jani-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
@@ -209,5 +187,3 @@
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=janiaarjav@gmail.com"><img src="https://img.shields.io/badge/Email-janiaarjav-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/u/janiaarjav/"><img src="https://img.shields.io/badge/LeetCode-janiaarjav-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
-
-</details>
