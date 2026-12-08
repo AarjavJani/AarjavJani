@@ -143,15 +143,38 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Stats and Summary
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AarjavJani&theme=github_dark" alt="GitHub profile summary" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AarjavJani&theme=github_dark" alt="Repositories per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AarjavJani&theme=github_dark" alt="Top languages by repository" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AarjavJani&theme=github_dark" alt="Top languages by commit" />
+</p>
+
+<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AarjavJani&theme=github_dark" alt="GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AarjavJani&theme=github_dark&utcOffset=5.5" alt="Commits by hour, UTC+5:30" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=AarjavJani&theme=github-dark-blue" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## 🏅 GitHub Achievements
+
+<p align="center">
+  <a href="https://github.com/AarjavJani?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="110" alt="GitHub YOLO achievement badge" /></a>
+  <br />
+  <b>YOLO</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AarjavJani?tab=achievements">View all my GitHub achievements</a>
 </p>
 
 ---
@@ -161,5 +184,6 @@
 <p>
   <a href="https://www.linkedin.com/in/janiaarjav/"><img src="https://img.shields.io/badge/LinkedIn-Aarjav%20Jani-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://www.kaggle.com/janiaarjav"><img src="https://img.shields.io/badge/Kaggle-janiaarjav-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  <a href="mailto:janiaarjav@gmail.com"><img src="https://img.shields.io/badge/Email-janiaarjav-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=janiaarjav@gmail.com"><img src="https://img.shields.io/badge/Email-janiaarjav-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/janiaarjav/"><img src="https://img.shields.io/badge/LeetCode-janiaarjav-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
