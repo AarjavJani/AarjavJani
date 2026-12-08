@@ -6,8 +6,11 @@
 ## 🚀 About Me
 
 - 🎓 BTech in Computer Science and Engineering, GSFC University, Vadodara (2022–2026)
-- 🛰 I build deep learning models for satellite imagery
+- 🧪 Deep learning for satellite imagery: SAR → optical, GANs and super-resolution
+- 🛰 Passionate about AI research, spaceborne imaging and high-impact tech
 - 💻 I also build web backends and full-stack applications
+- 🎉 Co-built the Ananta '25 fest web platform, serving 5,000+ users
+- 🤝 Open to collaborations on AI/ML, web apps and research engineering
 - 📫 Reach me at **janiaarjav@gmail.com**
 
 ---
@@ -58,13 +61,24 @@
 
 ## 🌟 Featured Projects
 
-### 🌈 [SAR Image Colorization](https://github.com/Arnavshah22/SARs-Image-Colorization-using-Deep-Learning-)
-- PyTorch encoder-decoder that colorizes SAR images for remote sensing
-- 🥇 1st position, Tech Xhibit 2025
+### 🛰 [Dual-Image Super-Resolution for Optical Satellite Imagery](https://github.com/Arnavshah22/Dual-Image-Super-Resolution-for-optical-Satellite-Imagery)
+*With [Arnav Shah](https://github.com/Arnavshah22)*
+- Dual-stream EDSR-based architecture that processes two complementary satellite images before fusion
+- Feature fusion with channel-wise attention and concatenation for spectral and structural consistency
+- Full PyTorch pipeline: residual blocks, pixel-shuffle 4x upsampling, PROBA-V data loaders, augmentations, metrics
+- **22.7 dB PSNR**, ahead of classical and single-image SR baselines
 
-### 🛰 [Dual-Image Super-Resolution](https://github.com/Arnavshah22/Dual-Image-Super-Resolution-for-optical-Satellite-Imagery)
-- Fuses multi-temporal satellite images for 4x upscaling with residual blocks
-- Training pipeline on PROBA-V with custom data loaders and PSNR metrics
+### 🌈 [SAR → Optical Translation](https://github.com/Arnavshah22/SARs-Image-Colorization-using-Deep-Learning-)
+*With [Arnav Shah](https://github.com/Arnavshah22) · 🥇 1st position, Tech Xhibit 2025*
+- Noise-aware, disentangled two-stage pipeline that separates SAR speckle noise from content structure
+- Content–Semantic Colorization Network trained with perceptual, reconstruction, adversarial and cycle-consistency losses
+- Better PSNR, SSIM and visual coherence than Pix2Pix and vanilla GAN baselines
+- Full SAR preprocessing: normalization, speckle modeling, alignment
+
+### 🎉 [Ananta '25: GSFC University Fest Platform](https://www.anantagsfcu.in/)
+*With [Arnav Shah](https://github.com/Arnavshah22) · 5,000+ users*
+- Modular system: event engine, QR passes, sponsor panel, admin console, digital vault
+- Real-time dashboards for volunteers, coordinators and admins
 
 ### 🛡 MayaBhedi Cyber Suite
 - Collaborative academic project: modular GUI suite for network scanning and malware analysis
@@ -78,7 +92,7 @@
 - Built a multi-threaded email verification engine with DNS fallback and caching
 - Developed a real-time face recognition attendance system for CPU and GPU
 
-**Co. Web Head, [Ananta University Fest '25](https://ananta-2025.vercel.app/)** (Dec 2024 – Nov 2025)
+**Co. Web Head, Ananta University Fest '25** (Dec 2024 – Nov 2025)
 - Led backend development of event dashboards in PHP and MySQL
 - Integrated a Google Dialogflow chatbot and managed deployment
 
