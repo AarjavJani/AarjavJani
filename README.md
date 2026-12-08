@@ -75,7 +75,7 @@
 - Better PSNR, SSIM and visual coherence than Pix2Pix and vanilla GAN baselines
 - Full SAR preprocessing: normalization, speckle modeling, alignment
 
-### 🎉 [Ananta '25: GSFC University Fest Platform](https://www.anantagsfcu.in/)
+### 🎉 [Ananta '25: GSFC University Fest Platform](https://ananta-2025.vercel.app/)
 *With [Arnav Shah](https://github.com/Arnavshah22) · 5,000+ users*
 - Modular system: event engine, QR passes, sponsor panel, admin console, digital vault
 - Real-time dashboards for volunteers, coordinators and admins
